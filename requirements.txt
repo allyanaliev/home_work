@@ -1,0 +1,19 @@
+# Core Automation Framework
+playwright>=1.50.0  # Core engine for browser automation
+pytest>=8.0.0       # Test runner
+pytest-playwright>=0.5.0  # Playwright plugin for Pytest
+
+# Parallel Execution (Requirement 5)
+pytest-xdist>=3.5.0  # Enables parallel execution (e.g., pytest -n 5)
+
+# Infrastructure & Configuration (Requirement 3 & 5)
+pyyaml>=6.0.1       # To parse config.yaml
+python-dotenv>=1.0.1  # For managing Environment Variables (GRID_URL, ENV)
+
+# Reporting & Documentation (Requirement 10)
+allure-pytest>=2.13.0  # Generates professional Allure reports
+pytest-html>=4.1.0    # Optional: Basic HTML reporting
+
+# Utilities
+requests>=2.31.0     # For potential API health checks of the Grid
+pytest-asyncio

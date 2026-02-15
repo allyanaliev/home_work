@@ -1,0 +1,20 @@
+env: "prod"
+
+base_url: "https://www.ebay.com"
+
+browser:
+  name: "chromium"      # chromium / firefox / webkit
+  headless: true
+  slow_mo: 0
+
+remote:
+  enabled: false
+  ws_endpoint: ""       # e.g. ws://moon.example.com/playwright/chromium
+
+timeouts:
+  default: 10000        # ms
+  locator_retry: 3
+  locator_retry_backoff_ms: 500
+
+reports:
+  output_dir: "reports"

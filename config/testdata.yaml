@@ -1,0 +1,6 @@
+search_scenarios:
+  - name: "wallet_under_50"
+    query: "wallet"
+    max_price: 50
+    limit: 5
+
